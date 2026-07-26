@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | MindCare</title>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- 🌿 Navbar -->
+  <header class="navbar">
+    <div class="logo">🌿 MindCare</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="stress-test.html">Stress Test</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 💬 Contact Section -->
+  <section class="contact-section">
+    <div class="contact-container">
+      <h1>Get in Touch</h1>
+      <p>Have any questions, feedback, or suggestions? We'd love to hear from you!</p>
+
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Your email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Subject" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <div id="successMessage" class="hidden">
+        💙 Thank you! Your message has been sent successfully.
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌙 Footer -->
+  <footer>
+    <p>© 2025 MindCare | Built with 💙 for Better Minds</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

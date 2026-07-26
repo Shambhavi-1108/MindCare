@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Tracker | MindCare</title>
+  <link rel="stylesheet" href="mood.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- 🌸 Navbar -->
+  <header class="navbar">
+    <div class="logo">🌿 MindCare</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="dash-board.html">Home</a></li>
+        <li><a href="stress-test.html">Stress Test</a></li>
+        <li><a href="relaxation.html">Relaxation</a></li>
+        <li><a href="mood.html" class="active">Mood Tracker</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🌈 Hero Section -->
+  <section class="hero">
+    <h1>🌈 Mood Tracker</h1>
+    <p>Log your emotions daily and discover your inner patterns of calm and joy.</p>
+  </section>
+
+  <!-- ✨ Main Tracker -->
+  <main class="container fade-in">
+    <section class="mood-input">
+      <h2>How are you feeling today?</h2>
+      <div class="emoji-options">
+        <span class="emoji" data-mood="Happy">😊</span>
+        <span class="emoji" data-mood="Sad">😔</span>
+        <span class="emoji" data-mood="Angry">😡</span>
+        <span class="emoji" data-mood="Anxious">😟</span>
+        <span class="emoji" data-mood="Relaxed">😌</span>
+      </div>
+
+      <textarea id="moodNote" placeholder="Write something about your day..."></textarea>
+      <button id="saveMood">Save Mood</button>
+    </section>
+
+    <section class="chart-section fade-in">
+      <h2>Your Weekly Mood Trend</h2>
+      <canvas id="moodChart"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MindCare | Your Well-being Matters 💜</p>
+  </footer>
+
+  <script type="module" src="mood.js"></script>
+</body>
+</html>

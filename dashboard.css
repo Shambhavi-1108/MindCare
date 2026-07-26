@@ -1,0 +1,187 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(to bottom right, rgba(240, 245, 255, 0.9), rgba(249, 236, 255, 0.9)),
+              url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1920&q=80')
+              no-repeat center/cover;
+  color: #333;
+  min-height: 100vh;
+  padding-top: 80px;
+  scroll-behavior: smooth;
+}
+
+/* 🌿 Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #6a1b9a;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #6a1b9a;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #ab47bc;
+}
+
+/* 💜 Hero Section */
+.hero {
+  text-align: center;
+  color: #4a148c;
+  padding: 60px 20px 20px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* 📊 Dashboard Layout */
+.dashboard-container {
+  max-width: 1000px;
+  margin: 40px auto 60px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  padding: 20px;
+}
+
+/* ✨ Cards */
+.card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(106, 27, 154, 0.2);
+}
+
+.card h2 {
+  color: #6a1b9a;
+  margin-bottom: 15px;
+}
+
+/* Mood List */
+#moodList {
+  list-style: none;
+  padding: 0;
+}
+
+#moodList li {
+  background: rgba(230, 210, 250, 0.8);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #4a148c;
+  transition: background 0.3s;
+}
+
+#moodList li:hover {
+  background: rgba(206, 147, 216, 0.9);
+  color: white;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #7e57c2, #ba68c8);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+  transform: scale(1.05);
+}
+
+/* Chart */
+canvas {
+  width: 100%;
+  max-height: 350px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #4a148c;
+  font-size: 0.9rem;
+}
+
+/* 🌸 Fade-In Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dashboard-container {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}

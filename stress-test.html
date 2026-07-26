@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindCare | Stress Test</title>
+  <link rel="stylesheet" href="stress-test.css" />
+</head>
+<body>
+
+  <!-- 🌿 Navbar -->
+  <header class="navbar">
+    <div class="logo">🌿 MindCare</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="dash-board.html">Home</a></li>
+        <li><a href="stress-test.html" class="active" aria-current="page">Stress Test</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🧘‍♀️ Stress Test Section -->
+  <section class="test-container">
+    <h1>🧘‍♀️ Stress Level Test</h1>
+    <p>Take a deep breath, relax, and answer a few quick questions to reflect on your current stress level.</p>
+
+    <form id="stressForm">
+      <div class="question">
+        <label>1. How often do you feel overwhelmed by daily tasks?</label><br>
+        <select name="q1" required>
+          <option value="1">Rarely</option>
+          <option value="2">Sometimes</option>
+          <option value="3">Often</option>
+          <option value="4">Almost Always</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>2. How well are you sleeping these days?</label><br>
+        <select name="q2" required>
+          <option value="1">Very Well</option>
+          <option value="2">Okay</option>
+          <option value="3">Not Great</option>
+          <option value="4">Poorly</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>3. How often do you feel anxious or restless?</label><br>
+        <select name="q3" required>
+          <option value="1">Rarely</option>
+          <option value="2">Sometimes</option>
+          <option value="3">Often</option>
+          <option value="4">Almost Always</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>4. How satisfied are you with your work-life balance?</label><br>
+        <select name="q4" required>
+          <option value="1">Very Satisfied</option>
+          <option value="2">Somewhat Satisfied</option>
+          <option value="3">Not Satisfied</option>
+          <option value="4">Extremely Dissatisfied</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>5. How often do you experience headaches or fatigue?</label><br>
+        <select name="q5" required>
+          <option value="1">Rarely</option>
+          <option value="2">Sometimes</option>
+          <option value="3">Often</option>
+          <option value="4">Almost Always</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Check My Stress Level</button>
+    </form>
+
+    <div class="result-box" id="resultBox">
+      <h2>Your Stress Level: <span id="stressLevel"></span></h2>
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+      <p id="suggestion"></p>
+    </div>
+  </section>
+
+  <!-- 🌙 Footer -->
+  <footer>
+    <p>© 2025 MindCare | Built with 💙 for Better Minds</p>
+  </footer>
+
+  <script src="stress-test.js"></script>
+</body>
+</html>

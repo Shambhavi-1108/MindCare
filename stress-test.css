@@ -1,0 +1,187 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌿 Body Background with Calm Nature Feel */
+body {
+  background: linear-gradient(to bottom right, rgba(223,244,243,0.9), rgba(200,225,255,0.85)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80') no-repeat center/cover;
+  color: #333;
+  padding-top: 80px;
+  scroll-behavior: smooth;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #004b63;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #004b63;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #00a8cc;
+}
+
+/* 🧘 Test Container */
+.test-container {
+  max-width: 650px;
+  margin: 80px auto;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  padding: 50px 40px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+}
+
+.test-container h1 {
+  color: #004b63;
+  margin-bottom: 15px;
+}
+
+.test-container p {
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* Questions */
+.question {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.question label {
+  font-weight: 500;
+  color: #004b63;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+select:focus {
+  border-color: #00a8cc;
+  box-shadow: 0 0 8px rgba(0,168,204,0.3);
+}
+
+/* Button */
+.btn {
+  background-color: #00a8cc;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #007ea7;
+  transform: translateY(-2px);
+}
+
+/* 🌈 Result Box */
+.result-box {
+  display: none;
+  margin-top: 40px;
+  background: rgba(227, 242, 253, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.result-box h2 {
+  color: #004b63;
+}
+
+.progress-bar {
+  width: 100%;
+  background-color: #cce7ff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+  height: 20px;
+}
+
+#progress {
+  width: 0%;
+  height: 100%;
+  background-color: #00a8cc;
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+}
+
+#suggestion {
+  font-size: 1rem;
+  color: #003366;
+  margin-top: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #004b63;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
+
+/* 🌱 Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 30px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .test-container {
+    margin: 60px 20px;
+    padding: 40px 25px;
+  }
+}

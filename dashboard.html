@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | MindCare</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- 🌿 Navbar -->
+  <header class="navbar">
+    <div class="logo">🧠 MindCare</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="relaxation.html">Relaxation</a></li>
+        <li><a href="mood.html">Mood Tracker</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 💜 Hero Section -->
+  <section class="hero fade-in">
+    <h1>💜 Your Wellness Dashboard</h1>
+    <p>Welcome back! Here’s a snapshot of your mental well-being journey.</p>
+  </section>
+
+  <main class="dashboard-container fade-in">
+    <section class="card">
+      <h2>🧠 Stress Test Summary</h2>
+      <p id="stressResult">Loading your latest stress result...</p>
+    </section>
+
+    <section class="card">
+      <h2>📊 Weekly Mood Trend</h2>
+      <canvas id="moodChart"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>🌈 Recent Mood Entries</h2>
+      <ul id="moodList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>🌿 Personalized Wellness Tip</h2>
+      <p id="wellnessTip">Fetching your daily tip...</p>
+      <button id="newTip">Show Another Tip</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MindCare | Your Mind Matters 💫</p>
+  </footer>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+/* MindCare Create Account Page */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+.background {
+  background: url('signup.avif')
+              no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+
+.quote h2 {
+  font-weight: 300;
+  font-size: 1.4rem;
+  line-height: 1.6;
+}
+
+.signup-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  width: 340px;
+  text-align: center;
+}
+
+.signup-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.signup-container h1 span {
+  color: #5cbdb9;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+form input:focus {
+  border-color: #5cbdb9;
+  box-shadow: 0 0 5px rgba(92,189,185,0.4);
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #5cbdb9;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background-color: #4aa6a3;
+}
+
+form p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+form a {
+  color: #5cbdb9;
+  text-decoration: none;
+}
+
+form a:hover {
+  text-decoration: underline;
+}

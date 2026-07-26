@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindCare | Relaxation Zone</title>
+  <link rel="stylesheet" href="relaxation.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🌿 MindCare</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="dash-board.html">Home</a></li>
+        <li><a href="stress-test.html">Stress Test</a></li>
+        <li><a href="relaxation.html" class="active">Relaxation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h1>🌿 MindCare Relaxation Zone</h1>
+    <p>Take a deep breath, unwind, and find your calm.</p>
+  </section>
+
+  <main class="relax-container">
+    <!-- 🎧 Guided Meditation Section -->
+    <section class="audio-section fade-in">
+      <h2>🎧 Guided Meditation</h2>
+      <p>Listen to peaceful sounds and meditations designed to calm your mind.</p>
+      
+      <div class="audio-list">
+        <div class="audio-card">
+          <p>Peaceful Piano</p>
+          <audio controls>
+            <source src="peaceful-piano-background-music-423216.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+          </audio>
+        </div>
+
+        <div class="audio-card">
+          <p>Rain Sounds</p>
+          <audio controls>
+            <source src="calming-rain-257596.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+          </audio>
+        </div>
+
+        <div class="audio-card">
+          <p>Morning Meditation</p>
+          <audio controls>
+            <source src="meditation-music-427644.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🌬️ Breathe With Me Section -->
+    <section class="breathe-section fade-in">
+      <h2>🫁 Breathe With Me</h2>
+      <p>Follow the circle — inhale, hold, exhale... and find your rhythm.</p>
+
+      <div class="circle-container">
+        <div class="circle"></div>
+      </div>
+
+      <p id="breath-text">Inhale...</p>
+      <button id="start-btn">Start</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MindCare | Relax. Refresh. Reconnect 💚</p>
+  </footer>
+
+  <script src="relaxation.js"></script>
+</body>
+</html>
